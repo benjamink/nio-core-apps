@@ -4,7 +4,11 @@
 # Each entry copies a host file into the MS-DOS boot image with the given name.
 # Optional entries (required: false) are skipped when the source file is missing.
 
+# CONFIG.EXE is the config app: build it first in repos/nio-config with
+# make TARGET=msdos (the workspace environment exports NIO_CONFIG_MSDOS_BIN).
 apps:
+  - src: ${NIO_CONFIG_MSDOS_BIN}/config-nio.exe
+    name: CONFIG.EXE
   - src: ${BOOT_DISK_BIN}/fhost.exe
     name: FHOST.EXE
   - src: ${BOOT_DISK_BIN}/fls.exe
