@@ -15,8 +15,12 @@ apps:
     name: FLS.EXE
   - src: ${BOOT_DISK_BIN}/fin.exe
     name: FIN.EXE
+  - src: ${BOOT_DISK_BIN}/fout.exe
+    name: FOUT.EXE
   - src: ${BOOT_DISK_BIN}/fmount.exe
     name: FMOUNT.EXE
+  - src: ${BOOT_DISK_BIN}/fumount.exe
+    name: FUMOUNT.EXE
   - src: ${BOOT_DISK_BIN}/fboot.exe
     name: FBOOT.EXE
   - src: ${BOOT_DISK_BIN}/fdrive.exe
