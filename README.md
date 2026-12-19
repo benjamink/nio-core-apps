@@ -45,6 +45,12 @@ make TARGET=msdos boot-disk FUJINET_NIO_LIB=../fujinet-nio-lib
 make TARGET=atari boot-disk FUJINET_NIO_LIB=../fujinet-nio-lib
 ```
 
+The MS-DOS boot disk (label `FNBOOT`, the utility disk `FUJINET.SYS` shows on
+the PC's first free drive letter) also carries the config app as `CONFIG.EXE`.
+Build it first with `make TARGET=msdos` in `repos/nio-config`; the disk build
+takes it from `$NIO_CONFIG_MSDOS_BIN/config-nio.exe`, which the workspace's
+`scripts/env.sh` sets to that build's `build/msdos/bin`.
+
 BBC core utilities are currently generated from `fn-rom`, because the BBC uses
 small ASM transient utilities rather than these portable C programs.
 
